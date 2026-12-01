@@ -3,7 +3,7 @@
   "leagueId": 2108436489,
   "season": 2026,
   "leagueName": "Stach Fantasy Football",
-  "updatedAt": "2026-11-29T21:33:19.372131+00:00",
+  "updatedAt": "2026-12-01T04:24:32.293007+00:00",
   "throughWeek": 11,
   "currentWeek": 12,
   "regularSeasonWeeks": 14,
@@ -23,7 +23,7 @@
       "averageRank": 1.01,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 32.4,
+      "champPct": 32.9,
       "roster": [
         {
           "name": "Jaxon Smith-Njigba",
@@ -136,8 +136,8 @@
       "projectedWins": 8.7,
       "averageRank": 2.31,
       "playoffPct": 100.0,
-      "byePct": 80.9,
-      "champPct": 25.9,
+      "byePct": 80.7,
+      "champPct": 26.1,
       "roster": [
         {
           "name": "Ja'Marr Chase",
@@ -255,9 +255,9 @@
       "strength": 119.7,
       "projectedWins": 7.3,
       "averageRank": 4.28,
-      "playoffPct": 90.7,
-      "byePct": 12.1,
-      "champPct": 11.5,
+      "playoffPct": 91.2,
+      "byePct": 12.2,
+      "champPct": 11.0,
       "roster": [
         {
           "name": "Amon-Ra St. Brown",
@@ -368,10 +368,10 @@
       "ppg": 109.3,
       "strength": 113.9,
       "projectedWins": 7.5,
-      "averageRank": 4.93,
-      "playoffPct": 79.6,
-      "byePct": 3.5,
-      "champPct": 5.9,
+      "averageRank": 4.89,
+      "playoffPct": 80.6,
+      "byePct": 3.7,
+      "champPct": 6.0,
       "roster": [
         {
           "name": "Jahmyr Gibbs",
@@ -434,12 +434,6 @@
           "projected": 0.0
         },
         {
-          "name": "Chris Godwin Jr.",
-          "injury": "ACTIVE",
-          "slot": 20,
-          "projected": 6.0
-        },
-        {
           "name": "Dalton Kincaid",
           "injury": "ACTIVE",
           "slot": 6,
@@ -474,6 +468,12 @@
           "injury": "ACTIVE",
           "slot": 16,
           "projected": 6.5
+        },
+        {
+          "name": "Brandon Aiyuk",
+          "injury": "ACTIVE",
+          "slot": 20,
+          "projected": null
         }
       ]
     },
@@ -487,11 +487,11 @@
       "pointsAgainst": 1411.12,
       "ppg": 126.0,
       "strength": 122.9,
-      "projectedWins": 6.7,
-      "averageRank": 4.96,
-      "playoffPct": 76.7,
+      "projectedWins": 6.8,
+      "averageRank": 4.88,
+      "playoffPct": 78.3,
       "byePct": 2.9,
-      "champPct": 11.3,
+      "champPct": 11.6,
       "roster": [
         {
           "name": "Puka Nacua",
@@ -608,10 +608,10 @@
       "ppg": 121.0,
       "strength": 117.5,
       "projectedWins": 6.4,
-      "averageRank": 5.83,
-      "playoffPct": 60.8,
-      "byePct": 0.6,
-      "champPct": 5.5,
+      "averageRank": 5.87,
+      "playoffPct": 59.8,
+      "byePct": 0.5,
+      "champPct": 5.6,
       "roster": [
         {
           "name": "Jonathan Taylor",
@@ -663,7 +663,7 @@
         },
         {
           "name": "Kenny Gainwell",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 9.23
         },
@@ -699,7 +699,7 @@
         },
         {
           "name": "Antonio Williams",
-          "injury": "ACTIVE",
+          "injury": "DOUBTFUL",
           "slot": 4,
           "projected": 11.53
         },
@@ -722,10 +722,10 @@
       "ppg": 109.6,
       "strength": 115.9,
       "projectedWins": 6.2,
-      "averageRank": 7.06,
-      "playoffPct": 33.1,
+      "averageRank": 7.05,
+      "playoffPct": 33.5,
       "byePct": 0.0,
-      "champPct": 2.9,
+      "champPct": 2.8,
       "roster": [
         {
           "name": "Saquon Barkley",
@@ -842,10 +842,10 @@
       "ppg": 106.7,
       "strength": 113.2,
       "projectedWins": 6.4,
-      "averageRank": 6.98,
-      "playoffPct": 39.0,
+      "averageRank": 7.05,
+      "playoffPct": 37.4,
       "byePct": 0.0,
-      "champPct": 2.7,
+      "champPct": 2.4,
       "roster": [
         {
           "name": "CeeDee Lamb",
@@ -861,7 +861,7 @@
         },
         {
           "name": "Kenneth Walker III",
-          "injury": "OUT",
+          "injury": "ACTIVE",
           "slot": 2,
           "projected": 0.0
         },
@@ -873,7 +873,7 @@
         },
         {
           "name": "Cam Skattebo",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 2,
           "projected": 17.4
         },
@@ -921,7 +921,7 @@
         },
         {
           "name": "Tyler Shough",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 13.61
         },
@@ -929,12 +929,6 @@
           "name": "J.K. Dobbins",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 0.0
-        },
-        {
-          "name": "Denzel Boston",
-          "injury": "QUESTIONABLE",
-          "slot": 23,
           "projected": 0.0
         },
         {
@@ -948,6 +942,12 @@
           "injury": "ACTIVE",
           "slot": 17,
           "projected": 8.96
+        },
+        {
+          "name": "Jalen Coker",
+          "injury": "ACTIVE",
+          "slot": 23,
+          "projected": 9.02
         }
       ]
     },
@@ -962,10 +962,10 @@
       "ppg": 112.3,
       "strength": 116.9,
       "projectedWins": 5.6,
-      "averageRank": 7.76,
-      "playoffPct": 20.1,
+      "averageRank": 7.8,
+      "playoffPct": 19.2,
       "byePct": 0.0,
-      "champPct": 1.8,
+      "champPct": 1.7,
       "roster": [
         {
           "name": "Bijan Robinson",
@@ -987,13 +987,13 @@
         },
         {
           "name": "Kyren Williams",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 2,
           "projected": 17.09
         },
         {
           "name": "Colston Loveland",
-          "injury": "DOUBTFUL",
+          "injury": "OUT",
           "slot": 6,
           "projected": 10.48
         },
@@ -1059,7 +1059,7 @@
         },
         {
           "name": "Deshaun Watson",
-          "injury": "ACTIVE",
+          "injury": "OUT",
           "slot": 0,
           "projected": 19.04
         }
@@ -1076,7 +1076,7 @@
       "ppg": 107.5,
       "strength": 110.2,
       "projectedWins": 3.4,
-      "averageRank": 9.87,
+      "averageRank": 9.86,
       "playoffPct": 0.0,
       "byePct": 0.0,
       "champPct": 0.0,
@@ -1089,7 +1089,7 @@
         },
         {
           "name": "Brock Bowers",
-          "injury": "QUESTIONABLE",
+          "injury": "OUT",
           "slot": 6,
           "projected": 0.0
         },
@@ -1137,7 +1137,7 @@
         },
         {
           "name": "Deebo Samuel Sr.",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 4,
           "projected": 9.91
         },
@@ -1189,9 +1189,9 @@
   "projectedSeeds": [
     1,
     9,
-    4,
     8,
     7,
+    4,
     10
   ],
   "completedMatchups": [
