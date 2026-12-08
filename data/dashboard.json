@@ -3,7 +3,7 @@
   "leagueId": 2108436489,
   "season": 2026,
   "leagueName": "Stach Fantasy Football",
-  "updatedAt": "2026-12-06T21:36:43.249624+00:00",
+  "updatedAt": "2026-12-08T03:20:06.409559+00:00",
   "throughWeek": 12,
   "currentWeek": 13,
   "regularSeasonWeeks": 14,
@@ -23,7 +23,7 @@
       "averageRank": 1.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 38.7,
+      "champPct": 38.8,
       "roster": [
         {
           "name": "Jaxon Smith-Njigba",
@@ -136,7 +136,7 @@
       "projectedWins": 8.0,
       "averageRank": 2.63,
       "playoffPct": 100.0,
-      "byePct": 67.6,
+      "byePct": 67.5,
       "champPct": 18.5,
       "roster": [
         {
@@ -213,7 +213,7 @@
         },
         {
           "name": "Caleb Williams",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 0,
           "projected": 14.36
         },
@@ -231,7 +231,7 @@
         },
         {
           "name": "Marvin Harrison Jr.",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 20,
           "projected": 6.84
         },
@@ -254,10 +254,10 @@
       "ppg": 124.6,
       "strength": 119.3,
       "projectedWins": 7.0,
-      "averageRank": 4.51,
-      "playoffPct": 78.5,
-      "byePct": 9.1,
-      "champPct": 8.9,
+      "averageRank": 4.53,
+      "playoffPct": 78.2,
+      "byePct": 9.0,
+      "champPct": 8.8,
       "roster": [
         {
           "name": "Puka Nacua",
@@ -357,7 +357,7 @@
         },
         {
           "name": "Ollie Gordon II",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 23,
           "projected": 13.54
         }
@@ -374,9 +374,9 @@
       "ppg": 123.7,
       "strength": 120.7,
       "projectedWins": 6.9,
-      "averageRank": 4.68,
-      "playoffPct": 80.1,
-      "byePct": 7.1,
+      "averageRank": 4.66,
+      "playoffPct": 80.2,
+      "byePct": 7.2,
       "champPct": 10.0,
       "roster": [
         {
@@ -488,9 +488,9 @@
       "ppg": 122.3,
       "strength": 119.5,
       "projectedWins": 7.0,
-      "averageRank": 4.67,
-      "playoffPct": 81.3,
-      "byePct": 16.2,
+      "averageRank": 4.66,
+      "playoffPct": 81.4,
+      "byePct": 16.3,
       "champPct": 9.9,
       "roster": [
         {
@@ -602,8 +602,8 @@
       "ppg": 111.2,
       "strength": 118.3,
       "projectedWins": 6.9,
-      "averageRank": 6.01,
-      "playoffPct": 57.5,
+      "averageRank": 6.0,
+      "playoffPct": 57.7,
       "byePct": 0.0,
       "champPct": 5.6,
       "roster": [
@@ -717,7 +717,7 @@
       "strength": 116.0,
       "projectedWins": 7.0,
       "averageRank": 6.04,
-      "playoffPct": 57.7,
+      "playoffPct": 57.9,
       "byePct": 0.0,
       "champPct": 4.4,
       "roster": [
@@ -836,10 +836,10 @@
       "ppg": 115.9,
       "strength": 118.1,
       "projectedWins": 6.1,
-      "averageRank": 7.16,
-      "playoffPct": 33.6,
+      "averageRank": 7.18,
+      "playoffPct": 33.2,
       "byePct": 0.0,
-      "champPct": 3.4,
+      "champPct": 3.3,
       "roster": [
         {
           "name": "Bijan Robinson",
@@ -861,7 +861,7 @@
         },
         {
           "name": "Kyren Williams",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 16.05
         },
@@ -956,10 +956,10 @@
       "ppg": 105.4,
       "strength": 111.2,
       "projectedWins": 5.9,
-      "averageRank": 8.3,
-      "playoffPct": 11.3,
+      "averageRank": 8.29,
+      "playoffPct": 11.4,
       "byePct": 0.0,
-      "champPct": 0.6,
+      "champPct": 0.7,
       "roster": [
         {
           "name": "CeeDee Lamb",
@@ -1113,7 +1113,7 @@
         },
         {
           "name": "Michael Pittman Jr.",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 21,
           "projected": 5.46
         },
@@ -1149,7 +1149,7 @@
         },
         {
           "name": "Pat Freiermuth",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 6,
           "projected": 5.74
         },
