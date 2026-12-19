@@ -3,7 +3,7 @@
   "leagueId": 2108436489,
   "season": 2026,
   "leagueName": "Stach Fantasy Football",
-  "updatedAt": "2026-12-18T18:36:27.626083+00:00",
+  "updatedAt": "2026-12-19T18:03:04.659634+00:00",
   "throughWeek": 14,
   "currentWeek": 15,
   "regularSeasonWeeks": 14,
@@ -18,12 +18,12 @@
       "pointsFor": 1905.84,
       "pointsAgainst": 1592.44,
       "ppg": 136.1,
-      "strength": 129.9,
+      "strength": 130.0,
       "projectedWins": 12.0,
       "averageRank": 1.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 39.1,
+      "champPct": 39.4,
       "roster": [
         {
           "name": "Jaxon Smith-Njigba",
@@ -35,7 +35,7 @@
           "name": "Ashton Jeanty",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 15.12
+          "projected": 15.13
         },
         {
           "name": "Chris Olave",
@@ -53,7 +53,7 @@
           "name": "Tyler Warren",
           "injury": "ACTIVE",
           "slot": 6,
-          "projected": 10.23
+          "projected": 10.19
         },
         {
           "name": "Jayden Daniels",
@@ -95,7 +95,7 @@
           "name": "C.J. Stroud",
           "injury": "ACTIVE",
           "slot": 0,
-          "projected": 15.32
+          "projected": 15.24
         },
         {
           "name": "Chiefs D/ST",
@@ -107,7 +107,7 @@
           "name": "Kyle Pitts Sr.",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 7.85
+          "projected": 7.86
         },
         {
           "name": "Blake Corum",
@@ -132,24 +132,24 @@
       "pointsFor": 1749.72,
       "pointsAgainst": 1487.56,
       "ppg": 125.0,
-      "strength": 121.2,
+      "strength": 121.1,
       "projectedWins": 8.0,
       "averageRank": 2.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 23.2,
+      "champPct": 22.6,
       "roster": [
         {
           "name": "Ja'Marr Chase",
           "injury": "ACTIVE",
           "slot": 4,
-          "projected": 21.54
+          "projected": 21.53
         },
         {
           "name": "Derrick Henry",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 13.37
+          "projected": 13.38
         },
         {
           "name": "Trey McBride",
@@ -171,15 +171,15 @@
         },
         {
           "name": "Bhayshul Tuten",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 21,
-          "projected": 15.15
+          "projected": 14.7
         },
         {
           "name": "Jameson Williams",
           "injury": "ACTIVE",
           "slot": 4,
-          "projected": 12.23
+          "projected": 12.24
         },
         {
           "name": "Mike Evans",
@@ -191,7 +191,7 @@
           "name": "Jacory Croskey-Merritt",
           "injury": "ACTIVE",
           "slot": 2,
-          "projected": 13.61
+          "projected": 13.62
         },
         {
           "name": "Jerry Jeudy",
@@ -203,7 +203,7 @@
           "name": "Cam Little",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 10.2
+          "projected": 9.74
         },
         {
           "name": "Kyle Monangai",
@@ -221,7 +221,7 @@
           "name": "Jordan Love",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 20.3
+          "projected": 20.28
         },
         {
           "name": "Buccaneers D/ST",
@@ -233,7 +233,7 @@
           "name": "Marvin Harrison Jr.",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 9.0
+          "projected": 8.85
         },
         {
           "name": "Makai Lemon",
@@ -257,13 +257,13 @@
       "averageRank": 3.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 14.1,
+      "champPct": 14.6,
       "roster": [
         {
           "name": "Jonathan Taylor",
           "injury": "ACTIVE",
           "slot": 2,
-          "projected": 20.16
+          "projected": 20.14
         },
         {
           "name": "Omarion Hampton",
@@ -280,8 +280,8 @@
         {
           "name": "Malik Nabers",
           "injury": "ACTIVE",
-          "slot": 23,
-          "projected": 13.71
+          "slot": 20,
+          "projected": 13.65
         },
         {
           "name": "Tee Higgins",
@@ -293,19 +293,19 @@
           "name": "Carnell Tate",
           "injury": "ACTIVE",
           "slot": 4,
-          "projected": 16.83
+          "projected": 16.84
         },
         {
           "name": "Dak Prescott",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 16.6
+          "projected": 16.57
         },
         {
           "name": "Isaiah Likely",
           "injury": "ACTIVE",
           "slot": 6,
-          "projected": 12.51
+          "projected": 12.43
         },
         {
           "name": "Seahawks D/ST",
@@ -323,19 +323,19 @@
           "name": "Vikings D/ST",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 5.08
+          "projected": 5.02
         },
         {
           "name": "Jake Bates",
           "injury": "ACTIVE",
           "slot": 17,
-          "projected": 8.59
+          "projected": 8.6
         },
         {
           "name": "Josh Cameron",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 5.44
+          "projected": 4.93
         },
         {
           "name": "Keenan Allen",
@@ -346,7 +346,7 @@
         {
           "name": "Dylan Sampson",
           "injury": "ACTIVE",
-          "slot": 20,
+          "slot": 23,
           "projected": 11.68
         },
         {
@@ -366,12 +366,12 @@
       "pointsFor": 1694.46,
       "pointsAgainst": 1666.74,
       "ppg": 121.0,
-      "strength": 118.9,
+      "strength": 119.0,
       "projectedWins": 7.0,
       "averageRank": 4.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 9.6,
+      "champPct": 9.9,
       "roster": [
         {
           "name": "Chase Brown",
@@ -429,7 +429,7 @@
         },
         {
           "name": "Josh Jacobs",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 2,
           "projected": 17.71
         },
@@ -486,18 +486,18 @@
       "pointsFor": 1647.66,
       "pointsAgainst": 1624.64,
       "ppg": 117.7,
-      "strength": 116.4,
+      "strength": 116.5,
       "projectedWins": 7.0,
       "averageRank": 5.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 8.3,
+      "champPct": 7.7,
       "roster": [
         {
           "name": "Amon-Ra St. Brown",
           "injury": "ACTIVE",
           "slot": 4,
-          "projected": 17.54
+          "projected": 17.55
         },
         {
           "name": "James Cook III",
@@ -533,7 +533,7 @@
           "name": "Sam LaPorta",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 9.54
+          "projected": 9.55
         },
         {
           "name": "Travis Kelce",
@@ -557,7 +557,7 @@
           "name": "Germie Bernard",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 6.89
+          "projected": 6.91
         },
         {
           "name": "Will Reichard",
@@ -575,13 +575,13 @@
           "name": "Rams D/ST",
           "injury": "ACTIVE",
           "slot": 16,
-          "projected": 5.41
+          "projected": 5.38
         },
         {
           "name": "Brenton Strange",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 6.72
+          "projected": 6.27
         },
         {
           "name": "Geno Smith",
@@ -600,18 +600,18 @@
       "pointsFor": 1544.62,
       "pointsAgainst": 1686.52,
       "ppg": 110.3,
-      "strength": 112.5,
+      "strength": 112.6,
       "projectedWins": 7.0,
       "averageRank": 6.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 5.6,
+      "champPct": 5.9,
       "roster": [
         {
           "name": "Justin Jefferson",
           "injury": "ACTIVE",
           "slot": 23,
-          "projected": 20.3
+          "projected": 20.29
         },
         {
           "name": "DeVonta Smith",
@@ -635,13 +635,13 @@
           "name": "Jared Goff",
           "injury": "ACTIVE",
           "slot": 0,
-          "projected": 15.02
+          "projected": 15.01
         },
         {
           "name": "Parker Washington",
           "injury": "ACTIVE",
           "slot": 4,
-          "projected": 14.74
+          "projected": 13.45
         },
         {
           "name": "Kirk Cousins",
@@ -683,7 +683,7 @@
           "name": "Jordan Addison",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 9.14
+          "projected": 9.13
         },
         {
           "name": "Cade Otton",
@@ -714,7 +714,7 @@
       "pointsFor": 1506.16,
       "pointsAgainst": 1632.32,
       "ppg": 107.6,
-      "strength": 113.7,
+      "strength": 113.6,
       "projectedWins": 7.0,
       "averageRank": 7.0,
       "playoffPct": 0.0,
@@ -749,11 +749,11 @@
           "name": "Cam Skattebo",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 9.93
+          "projected": 9.88
         },
         {
           "name": "Harold Fannin Jr.",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 6,
           "projected": 13.18
         },
@@ -767,7 +767,7 @@
           "name": "DK Metcalf",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 11.43
+          "projected": 11.46
         },
         {
           "name": "Brock Purdy",
@@ -779,25 +779,25 @@
           "name": "Jakobi Meyers",
           "injury": "ACTIVE",
           "slot": 4,
-          "projected": 10.26
+          "projected": 9.28
         },
         {
           "name": "Mark Andrews",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 4.49
+          "projected": 4.51
         },
         {
           "name": "J.K. Dobbins",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 4.78
+          "projected": 4.75
         },
         {
           "name": "Jaguars D/ST",
           "injury": "ACTIVE",
           "slot": 16,
-          "projected": 6.41
+          "projected": 6.37
         },
         {
           "name": "Cameron Dicker",
@@ -821,7 +821,7 @@
           "name": "Justice Hill",
           "injury": "ACTIVE",
           "slot": 23,
-          "projected": 8.14
+          "projected": 8.18
         }
       ]
     },
@@ -834,7 +834,7 @@
       "pointsFor": 1592.4,
       "pointsAgainst": 1648.18,
       "ppg": 113.7,
-      "strength": 115.9,
+      "strength": 116.0,
       "projectedWins": 6.0,
       "averageRank": 8.0,
       "playoffPct": 0.0,
@@ -851,13 +851,13 @@
           "name": "Drake London",
           "injury": "ACTIVE",
           "slot": 4,
-          "projected": 15.15
+          "projected": 15.16
         },
         {
           "name": "Nico Collins",
           "injury": "ACTIVE",
           "slot": 4,
-          "projected": 12.25
+          "projected": 12.06
         },
         {
           "name": "Kyren Williams",
@@ -881,13 +881,13 @@
           "name": "Jaylen Warren",
           "injury": "ACTIVE",
           "slot": 23,
-          "projected": 15.55
+          "projected": 15.57
         },
         {
           "name": "Steelers D/ST",
           "injury": "ACTIVE",
           "slot": 16,
-          "projected": 7.42
+          "projected": 7.43
         },
         {
           "name": "Bryce Young",
@@ -929,7 +929,7 @@
           "name": "Malachi Fields",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 8.35
+          "projected": 8.85
         },
         {
           "name": "Colby Parkinson",
@@ -954,7 +954,7 @@
       "pointsFor": 1553.72,
       "pointsAgainst": 1543.4,
       "ppg": 111.0,
-      "strength": 112.7,
+      "strength": 113.0,
       "projectedWins": 6.0,
       "averageRank": 9.0,
       "playoffPct": 0.0,
@@ -963,9 +963,9 @@
       "roster": [
         {
           "name": "Jahmyr Gibbs",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 2,
-          "projected": 22.13
+          "projected": 23.06
         },
         {
           "name": "Josh Allen",
@@ -995,7 +995,7 @@
           "name": "Stefon Diggs",
           "injury": "ACTIVE",
           "slot": 4,
-          "projected": 11.12
+          "projected": 11.18
         },
         {
           "name": "Aaron Jones Sr.",
@@ -1013,7 +1013,7 @@
           "name": "Woody Marks",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 9.05
+          "projected": 9.12
         },
         {
           "name": "Romeo Doubs",
@@ -1061,7 +1061,7 @@
           "name": "Brandon Aiyuk",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 6.41
+          "projected": 0.0
         }
       ]
     },
@@ -1074,7 +1074,7 @@
       "pointsFor": 1497.06,
       "pointsAgainst": 1833.92,
       "ppg": 106.9,
-      "strength": 110.4,
+      "strength": 110.0,
       "projectedWins": 3.0,
       "averageRank": 10.0,
       "playoffPct": 0.0,
@@ -1089,15 +1089,15 @@
         },
         {
           "name": "Brock Bowers",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 6,
-          "projected": 13.42
+          "projected": 13.44
         },
         {
           "name": "Zay Flowers",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 4,
-          "projected": 13.95
+          "projected": 14.0
         },
         {
           "name": "Jaylen Waddle",
@@ -1115,19 +1115,19 @@
           "name": "Michael Pittman Jr.",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 3.88
+          "projected": 3.89
         },
         {
           "name": "Trevor Lawrence",
           "injury": "OUT",
           "slot": 0,
-          "projected": 16.43
+          "projected": 0.0
         },
         {
           "name": "Brian Thomas Jr.",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 4.67
+          "projected": 4.22
         },
         {
           "name": "Xavier Worthy",
@@ -1143,7 +1143,7 @@
         },
         {
           "name": "Alvin Kamara",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 20,
           "projected": 1.82
         },
@@ -1151,7 +1151,7 @@
           "name": "Pat Freiermuth",
           "injury": "ACTIVE",
           "slot": 20,
-          "projected": 7.62
+          "projected": 7.64
         },
         {
           "name": "Rachaad White",
@@ -1169,7 +1169,7 @@
           "name": "Bills D/ST",
           "injury": "ACTIVE",
           "slot": 16,
-          "projected": 5.29
+          "projected": 5.12
         },
         {
           "name": "Jason Sanders",
