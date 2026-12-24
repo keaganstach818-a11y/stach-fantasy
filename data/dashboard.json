@@ -3,7 +3,7 @@
   "leagueId": 2108436489,
   "season": 2026,
   "leagueName": "Stach Fantasy Football",
-  "updatedAt": "2026-12-23T19:46:14.171911+00:00",
+  "updatedAt": "2026-12-24T19:45:35.901490+00:00",
   "throughWeek": 14,
   "currentWeek": 15,
   "regularSeasonWeeks": 14,
@@ -23,7 +23,7 @@
       "averageRank": 1.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 35.6,
+      "champPct": 35.2,
       "roster": [
         {
           "name": "Jaxon Smith-Njigba",
@@ -63,7 +63,7 @@
         },
         {
           "name": "Rhamondre Stevenson",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 13.57
         },
@@ -99,7 +99,7 @@
         },
         {
           "name": "Kyle Pitts Sr.",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 7.76
         },
@@ -137,7 +137,7 @@
       "averageRank": 2.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 24.0,
+      "champPct": 25.1,
       "roster": [
         {
           "name": "Ja'Marr Chase",
@@ -171,7 +171,7 @@
         },
         {
           "name": "Bhayshul Tuten",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 21,
           "projected": 14.71
         },
@@ -257,7 +257,7 @@
       "averageRank": 3.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 13.6,
+      "champPct": 13.3,
       "roster": [
         {
           "name": "Jonathan Taylor",
@@ -371,7 +371,7 @@
       "averageRank": 4.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 10.7,
+      "champPct": 11.0,
       "roster": [
         {
           "name": "Chase Brown",
@@ -405,7 +405,7 @@
         },
         {
           "name": "Christian Watson",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 4,
           "projected": 16.62
         },
@@ -417,7 +417,7 @@
         },
         {
           "name": "T.J. Hockenson",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 6,
           "projected": 11.66
         },
@@ -429,7 +429,7 @@
         },
         {
           "name": "Josh Jacobs",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 2,
           "projected": 17.71
         },
@@ -491,7 +491,7 @@
       "averageRank": 5.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 8.5,
+      "champPct": 8.0,
       "roster": [
         {
           "name": "Amon-Ra St. Brown",
@@ -543,7 +543,7 @@
         },
         {
           "name": "KC Concepcion",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 12.72
         },
@@ -605,7 +605,7 @@
       "averageRank": 6.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 7.6,
+      "champPct": 7.3,
       "roster": [
         {
           "name": "Justin Jefferson",
@@ -921,7 +921,7 @@
         },
         {
           "name": "Joe Milton III",
-          "injury": "DOUBTFUL",
+          "injury": "INJURY_RESERVE",
           "slot": 20,
           "projected": 10.86
         },
@@ -1089,7 +1089,7 @@
         },
         {
           "name": "Brock Bowers",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 6,
           "projected": 13.39
         },
@@ -1149,7 +1149,7 @@
         },
         {
           "name": "Pat Freiermuth",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 7.64
         },
