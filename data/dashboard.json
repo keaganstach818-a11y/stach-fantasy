@@ -3,7 +3,7 @@
   "leagueId": 2108436489,
   "season": 2026,
   "leagueName": "Stach Fantasy Football",
-  "updatedAt": "2026-12-24T19:45:35.901490+00:00",
+  "updatedAt": "2026-12-25T19:32:33.203832+00:00",
   "throughWeek": 14,
   "currentWeek": 15,
   "regularSeasonWeeks": 14,
@@ -23,7 +23,7 @@
       "averageRank": 1.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 35.2,
+      "champPct": 35.6,
       "roster": [
         {
           "name": "Jaxon Smith-Njigba",
@@ -137,7 +137,7 @@
       "averageRank": 2.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 25.1,
+      "champPct": 25.8,
       "roster": [
         {
           "name": "Ja'Marr Chase",
@@ -252,12 +252,12 @@
       "pointsFor": 1743.36,
       "pointsAgainst": 1719.28,
       "ppg": 124.5,
-      "strength": 121.6,
+      "strength": 121.5,
       "projectedWins": 7.0,
       "averageRank": 3.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 13.3,
+      "champPct": 11.9,
       "roster": [
         {
           "name": "Jonathan Taylor",
@@ -315,7 +315,7 @@
         },
         {
           "name": "Zach Charbonnet",
-          "injury": "QUESTIONABLE",
+          "injury": "OUT",
           "slot": 20,
           "projected": 19.77
         },
@@ -366,12 +366,12 @@
       "pointsFor": 1694.46,
       "pointsAgainst": 1666.74,
       "ppg": 121.0,
-      "strength": 119.6,
+      "strength": 120.0,
       "projectedWins": 7.0,
       "averageRank": 4.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 11.0,
+      "champPct": 11.5,
       "roster": [
         {
           "name": "Chase Brown",
@@ -387,7 +387,7 @@
         },
         {
           "name": "Joe Burrow",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 0,
           "projected": 21.88
         },
@@ -441,7 +441,7 @@
         },
         {
           "name": "Jeremiyah Love",
-          "injury": "INJURY_RESERVE",
+          "injury": "QUESTIONABLE",
           "slot": 21,
           "projected": 0.0
         },
@@ -470,10 +470,10 @@
           "projected": 11.54
         },
         {
-          "name": "Bears D/ST",
+          "name": "Texans D/ST",
           "injury": "ACTIVE",
           "slot": 16,
-          "projected": 4.02
+          "projected": 6.14
         }
       ]
     },
@@ -491,7 +491,7 @@
       "averageRank": 5.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 8.0,
+      "champPct": 7.5,
       "roster": [
         {
           "name": "Amon-Ra St. Brown",
@@ -605,7 +605,7 @@
       "averageRank": 6.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 7.3,
+      "champPct": 7.7,
       "roster": [
         {
           "name": "Justin Jefferson",
@@ -807,7 +807,7 @@
         },
         {
           "name": "Jalen Coker",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 4,
           "projected": 12.8
         },
@@ -834,7 +834,7 @@
       "pointsFor": 1592.4,
       "pointsAgainst": 1648.18,
       "ppg": 113.7,
-      "strength": 115.5,
+      "strength": 115.4,
       "projectedWins": 6.0,
       "averageRank": 8.0,
       "playoffPct": 0.0,
@@ -993,13 +993,13 @@
         },
         {
           "name": "Stefon Diggs",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 4,
           "projected": 11.18
         },
         {
           "name": "Aaron Jones Sr.",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 2,
           "projected": 10.36
         },
@@ -1041,7 +1041,7 @@
         },
         {
           "name": "Chris Boswell",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 17,
           "projected": 0.0
         },
@@ -1089,7 +1089,7 @@
         },
         {
           "name": "Brock Bowers",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 6,
           "projected": 13.39
         },
@@ -1119,7 +1119,7 @@
         },
         {
           "name": "Trevor Lawrence",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 0,
           "projected": 0.0
         },
