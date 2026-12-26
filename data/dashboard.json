@@ -3,7 +3,7 @@
   "leagueId": 2108436489,
   "season": 2026,
   "leagueName": "Stach Fantasy Football",
-  "updatedAt": "2026-12-25T19:32:33.203832+00:00",
+  "updatedAt": "2026-12-26T18:37:06.042030+00:00",
   "throughWeek": 14,
   "currentWeek": 15,
   "regularSeasonWeeks": 14,
@@ -23,7 +23,7 @@
       "averageRank": 1.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 35.6,
+      "champPct": 36.0,
       "roster": [
         {
           "name": "Jaxon Smith-Njigba",
@@ -99,7 +99,7 @@
         },
         {
           "name": "Kyle Pitts Sr.",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 20,
           "projected": 7.76
         },
@@ -137,7 +137,7 @@
       "averageRank": 2.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 25.8,
+      "champPct": 25.1,
       "roster": [
         {
           "name": "Ja'Marr Chase",
@@ -171,7 +171,7 @@
         },
         {
           "name": "Bhayshul Tuten",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 21,
           "projected": 14.71
         },
@@ -183,7 +183,7 @@
         },
         {
           "name": "Mike Evans",
-          "injury": "QUESTIONABLE",
+          "injury": "OUT",
           "slot": 23,
           "projected": 14.39
         },
@@ -207,7 +207,7 @@
         },
         {
           "name": "Kyle Monangai",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 2,
           "projected": 9.61
         },
@@ -257,7 +257,7 @@
       "averageRank": 3.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 11.9,
+      "champPct": 11.1,
       "roster": [
         {
           "name": "Jonathan Taylor",
@@ -291,7 +291,7 @@
         },
         {
           "name": "Carnell Tate",
-          "injury": "QUESTIONABLE",
+          "injury": "OUT",
           "slot": 20,
           "projected": 16.84
         },
@@ -340,13 +340,13 @@
         {
           "name": "Keenan Allen",
           "injury": "ACTIVE",
-          "slot": 20,
+          "slot": 23,
           "projected": 7.53
         },
         {
           "name": "Dylan Sampson",
           "injury": "ACTIVE",
-          "slot": 23,
+          "slot": 20,
           "projected": 11.55
         },
         {
@@ -371,7 +371,7 @@
       "averageRank": 4.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 11.5,
+      "champPct": 12.3,
       "roster": [
         {
           "name": "Chase Brown",
@@ -393,13 +393,13 @@
         },
         {
           "name": "Quinshon Judkins",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 20,
           "projected": 0.0
         },
         {
           "name": "DJ Moore",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 13.0
         },
@@ -441,7 +441,7 @@
         },
         {
           "name": "Jeremiyah Love",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 21,
           "projected": 0.0
         },
@@ -453,7 +453,7 @@
         },
         {
           "name": "Ollie Gordon II",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 20,
           "projected": 0.0
         },
@@ -491,7 +491,7 @@
       "averageRank": 5.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 7.5,
+      "champPct": 7.7,
       "roster": [
         {
           "name": "Amon-Ra St. Brown",
@@ -543,7 +543,7 @@
         },
         {
           "name": "KC Concepcion",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 20,
           "projected": 12.72
         },
@@ -605,7 +605,7 @@
       "averageRank": 6.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 7.7,
+      "champPct": 7.8,
       "roster": [
         {
           "name": "Justin Jefferson",
@@ -627,7 +627,7 @@
         },
         {
           "name": "Bucky Irving",
-          "injury": "DOUBTFUL",
+          "injury": "OUT",
           "slot": 20,
           "projected": 0.0
         },
@@ -843,13 +843,13 @@
       "roster": [
         {
           "name": "Bijan Robinson",
-          "injury": "QUESTIONABLE",
-          "slot": 2,
+          "injury": "OUT",
+          "slot": 20,
           "projected": 18.87
         },
         {
           "name": "Drake London",
-          "injury": "QUESTIONABLE",
+          "injury": "OUT",
           "slot": 4,
           "projected": 14.98
         },
@@ -880,7 +880,7 @@
         {
           "name": "Jaylen Warren",
           "injury": "ACTIVE",
-          "slot": 23,
+          "slot": 2,
           "projected": 15.56
         },
         {
@@ -916,7 +916,7 @@
         {
           "name": "Adonai Mitchell",
           "injury": "ACTIVE",
-          "slot": 20,
+          "slot": 23,
           "projected": 10.06
         },
         {
@@ -1023,7 +1023,7 @@
         },
         {
           "name": "Dalton Kincaid",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 7.78
         },
@@ -1137,7 +1137,7 @@
         },
         {
           "name": "Deebo Samuel Sr.",
-          "injury": "QUESTIONABLE",
+          "injury": "OUT",
           "slot": 23,
           "projected": 14.32
         },
@@ -1149,7 +1149,7 @@
         },
         {
           "name": "Pat Freiermuth",
-          "injury": "QUESTIONABLE",
+          "injury": "OUT",
           "slot": 20,
           "projected": 7.64
         },
