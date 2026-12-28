@@ -3,7 +3,7 @@
   "leagueId": 2108436489,
   "season": 2026,
   "leagueName": "Stach Fantasy Football",
-  "updatedAt": "2026-12-27T18:41:29.973930+00:00",
+  "updatedAt": "2026-12-28T23:37:20.053216+00:00",
   "throughWeek": 14,
   "currentWeek": 15,
   "regularSeasonWeeks": 14,
@@ -23,7 +23,7 @@
       "averageRank": 1.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 36.0,
+      "champPct": 36.3,
       "roster": [
         {
           "name": "Jaxon Smith-Njigba",
@@ -137,7 +137,7 @@
       "averageRank": 2.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 25.5,
+      "champPct": 25.6,
       "roster": [
         {
           "name": "Ja'Marr Chase",
@@ -257,7 +257,7 @@
       "averageRank": 3.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 11.1,
+      "champPct": 11.2,
       "roster": [
         {
           "name": "Jonathan Taylor",
@@ -333,7 +333,7 @@
         },
         {
           "name": "Josh Cameron",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 4.96
         },
@@ -371,7 +371,7 @@
       "averageRank": 4.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 11.9,
+      "champPct": 11.3,
       "roster": [
         {
           "name": "Chase Brown",
@@ -491,7 +491,7 @@
       "averageRank": 5.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 7.2,
+      "champPct": 7.5,
       "roster": [
         {
           "name": "Amon-Ra St. Brown",
@@ -605,7 +605,7 @@
       "averageRank": 6.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 8.4,
+      "champPct": 8.0,
       "roster": [
         {
           "name": "Justin Jefferson",
@@ -723,7 +723,7 @@
       "roster": [
         {
           "name": "CeeDee Lamb",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 20.52
         },
@@ -933,7 +933,7 @@
         },
         {
           "name": "Colby Parkinson",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 6,
           "projected": 8.19
         },
@@ -1125,7 +1125,7 @@
         },
         {
           "name": "Brian Thomas Jr.",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": 4.23
         },
