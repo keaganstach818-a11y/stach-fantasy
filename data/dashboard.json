@@ -3,7 +3,7 @@
   "leagueId": 2108436489,
   "season": 2026,
   "leagueName": "Stach Fantasy Football",
-  "updatedAt": "2026-12-30T23:50:37.161525+00:00",
+  "updatedAt": "2026-12-31T20:46:30.290221+00:00",
   "throughWeek": 14,
   "currentWeek": 15,
   "regularSeasonWeeks": 14,
@@ -23,7 +23,7 @@
       "averageRank": 1.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 32.5,
+      "champPct": 33.0,
       "roster": [
         {
           "name": "Jaxon Smith-Njigba",
@@ -137,7 +137,7 @@
       "averageRank": 2.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 25.2,
+      "champPct": 24.8,
       "roster": [
         {
           "name": "Ja'Marr Chase",
@@ -257,7 +257,7 @@
       "averageRank": 3.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 13.4,
+      "champPct": 13.7,
       "roster": [
         {
           "name": "Jonathan Taylor",
@@ -371,12 +371,12 @@
       "averageRank": 4.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 11.7,
+      "champPct": 11.4,
       "roster": [
         {
           "name": "Chase Brown",
           "injury": "ACTIVE",
-          "slot": 2,
+          "slot": 20,
           "projected": null
         },
         {
@@ -454,12 +454,12 @@
         {
           "name": "Ollie Gordon II",
           "injury": "QUESTIONABLE",
-          "slot": 20,
+          "slot": 2,
           "projected": null
         },
         {
           "name": "Denzel Boston",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": null
         },
@@ -491,7 +491,7 @@
       "averageRank": 5.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 9.3,
+      "champPct": 9.4,
       "roster": [
         {
           "name": "Amon-Ra St. Brown",
@@ -605,7 +605,7 @@
       "averageRank": 6.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 7.9,
+      "champPct": 7.7,
       "roster": [
         {
           "name": "Justin Jefferson",
@@ -1011,7 +1011,7 @@
         },
         {
           "name": "Woody Marks",
-          "injury": "ACTIVE",
+          "injury": "QUESTIONABLE",
           "slot": 20,
           "projected": null
         },
@@ -1131,7 +1131,7 @@
         },
         {
           "name": "Xavier Worthy",
-          "injury": "QUESTIONABLE",
+          "injury": "OUT",
           "slot": 20,
           "projected": null
         },
