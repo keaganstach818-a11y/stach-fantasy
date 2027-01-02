@@ -3,7 +3,7 @@
   "leagueId": 2108436489,
   "season": 2026,
   "leagueName": "Stach Fantasy Football",
-  "updatedAt": "2027-01-01T21:08:23.548525+00:00",
+  "updatedAt": "2027-01-02T19:12:38.504967+00:00",
   "throughWeek": 14,
   "currentWeek": 15,
   "regularSeasonWeeks": 14,
@@ -23,7 +23,7 @@
       "averageRank": 1.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 32.5,
+      "champPct": 32.7,
       "roster": [
         {
           "name": "Jaxon Smith-Njigba",
@@ -137,7 +137,7 @@
       "averageRank": 2.0,
       "playoffPct": 100.0,
       "byePct": 100.0,
-      "champPct": 24.8,
+      "champPct": 25.2,
       "roster": [
         {
           "name": "Ja'Marr Chase",
@@ -183,7 +183,7 @@
         },
         {
           "name": "Mike Evans",
-          "injury": "QUESTIONABLE",
+          "injury": "OUT",
           "slot": 21,
           "projected": null
         },
@@ -257,7 +257,7 @@
       "averageRank": 3.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 13.4,
+      "champPct": 14.0,
       "roster": [
         {
           "name": "Jonathan Taylor",
@@ -315,7 +315,7 @@
         },
         {
           "name": "Zach Charbonnet",
-          "injury": "QUESTIONABLE",
+          "injury": "ACTIVE",
           "slot": 20,
           "projected": null
         },
@@ -371,7 +371,7 @@
       "averageRank": 4.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 11.8,
+      "champPct": 11.3,
       "roster": [
         {
           "name": "Chase Brown",
@@ -491,7 +491,7 @@
       "averageRank": 5.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 9.8,
+      "champPct": 8.8,
       "roster": [
         {
           "name": "Amon-Ra St. Brown",
@@ -605,7 +605,7 @@
       "averageRank": 6.0,
       "playoffPct": 100.0,
       "byePct": 0.0,
-      "champPct": 7.6,
+      "champPct": 7.9,
       "roster": [
         {
           "name": "Justin Jefferson",
@@ -1083,7 +1083,7 @@
       "roster": [
         {
           "name": "Christian McCaffrey",
-          "injury": "DOUBTFUL",
+          "injury": "OUT",
           "slot": 2,
           "projected": null
         },
@@ -1137,7 +1137,7 @@
         },
         {
           "name": "Deebo Samuel Sr.",
-          "injury": "QUESTIONABLE",
+          "injury": "OUT",
           "slot": 23,
           "projected": null
         },
